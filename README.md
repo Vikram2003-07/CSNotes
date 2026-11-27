@@ -9,30 +9,28 @@ A repository for sharing Computer Science notes, resources, and study materials.
 
 ## About
 
-This repo is a collection of Computer Science notes organized by subject. Use it to study, reference, or contribute your own notes.
+This Repo is a collection of Computer Science notes organized by Subject, geared toward Aspiring Networking and Linux Administrators. Use it to study, reference, or contribute your own notes.
 
 ## Topics
 
 | Category | Status | Notes |
 |----------|--------|-------|
-| Algorithms | In Progress | Sorting, searching, graph algorithms |
-| Data Structures | In Progress | Arrays, linked lists, trees, hash maps |
-| Operating Systems | Planned | Processes, memory, concurrency |
-| Databases | Planned | SQL, NoSQL, indexing |
-| Computer Networks | Planned | TCP/IP, HTTP, DNS |
+| Computer Networks | Available | CCNA 200-301 Vol. 1 and Vol. 2 |
+| Operating Systems | Available | RHCSA Red Hat Enterprise Linux 9 |
+| Scripting | Available | Scripting for Beginners |
 
 ## Quick Start
 
 Clone the repo:
 
 ```bash
-git clone https://github.com/your-username/CSNotes.git
+git clone https://github.com/Vikram2003-07/CSNotes.git
 cd CSNotes
 ```
 
 ## Contributing
 
-Contributions are welcome! Feel free to open issues or submit pull requests with notes on any CS topic.
+Contributions are Welcome! Feel free to open issues or submit pull requests with notes on any CS topic.
 
 ---
 
